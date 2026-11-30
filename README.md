@@ -4,8 +4,6 @@ Repositorio del proyecto final del curso de Git. Contiene **Pendientes**, una li
 marcarlas como hechas, eliminarlas y filtrarlas. Los datos se guardan en el
 navegador (localStorage).
 
-Proyecto final del curso de Git: se desarrolló aplicando los 11 módulos del curso
-sobre un repositorio de GitHub.
 
 ## Autor
 
@@ -57,4 +55,4 @@ Para ejecutar Pendientes, abrir Pendientes/index.html en el navegador.
 
 ## Version
 
-1.0.0
+1.0.1
