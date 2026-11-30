@@ -51,4 +51,4 @@ Se eligió GitFlow para este proyecto con estas ramas:
 
 - `v1.0.0`: primera versión estable.
 - `v1.0.1`: mantenimiento.
-Descripcion: gestor de tareas sencillo.
+Descripcion: aplicacion web para gestionar tareas.
