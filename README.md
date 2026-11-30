@@ -1,6 +1,6 @@
-# Pendientes
+# Herramientas Case: Proyecto final de Git
 
-Lista de tareas web hecha con HTML, CSS y JavaScript. Permite agregar tareas,
+Repositorio del proyecto final del curso de Git. Contiene **Pendientes**, una lista de tareas web hecha con HTML, CSS y JavaScript. Permite agregar tareas,
 marcarlas como hechas, eliminarlas y filtrarlas. Los datos se guardan en el
 navegador (localStorage).
 
@@ -9,21 +9,22 @@ sobre un repositorio de GitHub.
 
 ## Autor
 
-- [Tu nombre completo]
+- Fco. Emmanuel Dorantes Caña (matrícula 164147), trabajo individual
 
 ## Cómo ejecutarlo
 
-1. Clona el repositorio: `git clone git@github.com:USUARIO/REPO.git`
-2. Abre `index.html` en el navegador.
+1. Clona el repositorio: `git clone git@github.com:FDorantes097/Herramientas-Case.git`
+2. Abre `Pendientes/index.html` en el navegador.
 
 ## Estructura
 
 | Archivo | Función |
 |---|---|
-| `index.html` | Estructura de la interfaz |
-| `estilos.css` | Estilos |
-| `app.js` | Lógica: agregar, completar, eliminar y filtrar tareas |
-| `docs/` | Presentaciones y bitácora técnica del curso |
+| `Pendientes/index.html` | Estructura de la interfaz |
+| `Pendientes/estilos.css` | Estilos |
+| `Pendientes/app.js` | Lógica: agregar, completar, eliminar y filtrar tareas |
+| `docs/presentaciones/` | Presentaciones de los módulos del curso |
+| `docs/bitacora/` | Bitácora técnica con capturas de terminal |
 
 ## Flujo de trabajo: GitFlow
 
