@@ -54,3 +54,7 @@ Se eligió GitFlow para este proyecto con estas ramas:
 Descripcion: lista de pendientes con filtros.
 Descripcion: aplicacion web para gestionar tareas.
 Para ejecutar Pendientes, abrir Pendientes/index.html en el navegador.
+
+## Version
+
+1.0.0
