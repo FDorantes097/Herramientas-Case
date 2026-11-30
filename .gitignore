@@ -1,0 +1,8 @@
+# Variables de entorno
+.env
+# Registros y Temporales
+*.log
+*.tmp
+# Sistema Operativo
+.DS_Store
+Thumbs.db

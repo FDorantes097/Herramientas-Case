@@ -51,3 +51,10 @@ Se eligió GitFlow para este proyecto con estas ramas:
 
 - `v1.0.0`: primera versión estable.
 - `v1.0.1`: mantenimiento.
+Descripcion: lista de pendientes con filtros.
+Descripcion: aplicacion web para gestionar tareas.
+Para ejecutar Pendientes, abrir Pendientes/index.html en el navegador.
+
+## Version
+
+1.0.0

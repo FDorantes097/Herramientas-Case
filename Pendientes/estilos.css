@@ -1,0 +1,63 @@
+:root {
+  --fondo: #eef3f0;
+  --tarjeta: #ffffff;
+  --tinta: #14231f;
+  --suave: #5b6b66;
+  --acento: #0f766e;
+  --peligro: #b42318;
+  --borde: #d3ddd8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+}
+.app {
+  width: 100%;
+  max-width: 520px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 28px;
+}
+h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
+#contador { margin: 4px 0 20px; color: var(--suave); }
+#formulario { display: flex; gap: 8px; }
+#entrada {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  font: inherit;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  color: var(--tinta);
+  padding: 10px 14px;
+}
+button:focus-visible, #entrada:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+#formulario button { background: var(--acento); border-color: var(--acento); color: #fff; }
+.filtros { display: flex; gap: 8px; margin: 20px 0 8px; }
+.filtros button.activo { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+ul { list-style: none; margin: 0; padding: 0; }
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--borde);
+}
+li span { flex: 1; overflow-wrap: anywhere; }
+li.hecha span { text-decoration: line-through; color: var(--suave); }
+li .borrar { color: var(--peligro); padding: 6px 10px; }
+#vacio { color: var(--suave); text-align: center; padding: 20px 0 0; }
