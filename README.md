@@ -52,3 +52,4 @@ Se eligió GitFlow para este proyecto con estas ramas:
 - `v1.0.0`: primera versión estable.
 - `v1.0.1`: mantenimiento.
 Descripcion: lista de pendientes con filtros.
+Descripcion: aplicacion web para gestionar tareas.
